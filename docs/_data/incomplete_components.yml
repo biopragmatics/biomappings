@@ -412,6 +412,18 @@
       name: femur
       prefix: aism
     target:
+      curie: hao:0000327
+      identifier: '0000327'
+      link: https://bioregistry.io/hao:0000327
+      name: femur
+      prefix: hao
+  - source:
+      curie: aism:0000076
+      identifier: '0000076'
+      link: https://bioregistry.io/aism:0000076
+      name: femur
+      prefix: aism
+    target:
       curie: bto:0001284
       identifier: 0001284
       link: https://bioregistry.io/bto:0001284
@@ -429,18 +441,6 @@
       link: https://bioregistry.io/clao:0000967
       name: femur
       prefix: clao
-  - source:
-      curie: aism:0000076
-      identifier: '0000076'
-      link: https://bioregistry.io/aism:0000076
-      name: femur
-      prefix: aism
-    target:
-      curie: hao:0000327
-      identifier: '0000327'
-      link: https://bioregistry.io/hao:0000327
-      name: femur
-      prefix: hao
   - source:
       curie: bto:0001284
       identifier: 0001284
@@ -825,11 +825,11 @@
       name: epidermis
       prefix: amphx
     target:
-      curie: hao:0000298
-      identifier: 0000298
-      link: https://bioregistry.io/hao:0000298
+      curie: lepao:0000080
+      identifier: 0000080
+      link: https://bioregistry.io/lepao:0000080
       name: epidermis
-      prefix: hao
+      prefix: lepao
   - source:
       curie: amphx:1000051
       identifier: '1000051'
@@ -837,11 +837,11 @@
       name: epidermis
       prefix: amphx
     target:
-      curie: lepao:0000080
-      identifier: 0000080
-      link: https://bioregistry.io/lepao:0000080
+      curie: hao:0000298
+      identifier: 0000298
+      link: https://bioregistry.io/hao:0000298
       name: epidermis
-      prefix: lepao
+      prefix: hao
   - source:
       curie: bto:0000404
       identifier: '0000404'
@@ -1410,11 +1410,11 @@
       name: normal distribution
       prefix: apollosv
     target:
-      curie: pato:0045042
-      identifier: '0045042'
-      link: https://bioregistry.io/pato:0045042
+      curie: obcs:0000005
+      identifier: '0000005'
+      link: https://bioregistry.io/obcs:0000005
       name: normal distribution
-      prefix: pato
+      prefix: obcs
   - source:
       curie: apollosv:00000036
       identifier: '00000036'
@@ -1434,11 +1434,11 @@
       name: normal distribution
       prefix: apollosv
     target:
-      curie: obcs:0000005
-      identifier: '0000005'
-      link: https://bioregistry.io/obcs:0000005
+      curie: pato:0045042
+      identifier: '0045042'
+      link: https://bioregistry.io/pato:0045042
       name: normal distribution
-      prefix: obcs
+      prefix: pato
   - source:
       curie: obcs:0000005
       identifier: '0000005'
@@ -2391,11 +2391,11 @@
       name: levofloxacin
       prefix: aro
     target:
-      curie: ncit:C1586
-      identifier: C1586
-      link: https://bioregistry.io/ncit:C1586
-      name: Levofloxacin
-      prefix: ncit
+      curie: chebi:63598
+      identifier: '63598'
+      link: https://bioregistry.io/chebi:63598
+      name: levofloxacin
+      prefix: chebi
   - source:
       curie: aro:0000071
       identifier: '0000071'
@@ -2403,11 +2403,11 @@
       name: levofloxacin
       prefix: aro
     target:
-      curie: chebi:63598
-      identifier: '63598'
-      link: https://bioregistry.io/chebi:63598
-      name: levofloxacin
-      prefix: chebi
+      curie: ncit:C1586
+      identifier: C1586
+      link: https://bioregistry.io/ncit:C1586
+      name: Levofloxacin
+      prefix: ncit
   nodes:
     aro:0000071:
       identifier: '0000071'
@@ -3771,11 +3771,11 @@
       name: linoleic acid
       prefix: aro
     target:
-      curie: chebi:17351
-      identifier: '17351'
-      link: https://bioregistry.io/chebi:17351
-      name: linoleic acid
-      prefix: chebi
+      curie: ncit:C615
+      identifier: C615
+      link: https://bioregistry.io/ncit:C615
+      name: Linoleic Acid
+      prefix: ncit
   - source:
       curie: aro:3003959
       identifier: '3003959'
@@ -3783,11 +3783,11 @@
       name: linoleic acid
       prefix: aro
     target:
-      curie: ncit:C615
-      identifier: C615
-      link: https://bioregistry.io/ncit:C615
-      name: Linoleic Acid
-      prefix: ncit
+      curie: chebi:17351
+      identifier: '17351'
+      link: https://bioregistry.io/chebi:17351
+      name: linoleic acid
+      prefix: chebi
   - source:
       curie: chebi:17351
       identifier: '17351'
@@ -5818,11 +5818,11 @@
       name: heart
       prefix: bto
     target:
-      curie: oarcs:0000253
-      identifier: '0000253'
-      link: https://bioregistry.io/oarcs:0000253
+      curie: lepao:0000027
+      identifier: '0000027'
+      link: https://bioregistry.io/lepao:0000027
       name: heart
-      prefix: oarcs
+      prefix: lepao
   - source:
       curie: bto:0000562
       identifier: '0000562'
@@ -5830,11 +5830,11 @@
       name: heart
       prefix: bto
     target:
-      curie: lepao:0000027
-      identifier: '0000027'
-      link: https://bioregistry.io/lepao:0000027
+      curie: oarcs:0000253
+      identifier: '0000253'
+      link: https://bioregistry.io/oarcs:0000253
       name: heart
-      prefix: lepao
+      prefix: oarcs
   - source:
       curie: lepao:0000027
       identifier: '0000027'
@@ -6021,11 +6021,11 @@
       name: leg
       prefix: bto
     target:
-      curie: clao:0000968
-      identifier: 0000968
-      link: https://bioregistry.io/clao:0000968
+      curie: hao:0000494
+      identifier: 0000494
+      link: https://bioregistry.io/hao:0000494
       name: leg
-      prefix: clao
+      prefix: hao
   - source:
       curie: bto:0000721
       identifier: '0000721'
@@ -6033,11 +6033,11 @@
       name: leg
       prefix: bto
     target:
-      curie: hao:0000494
-      identifier: 0000494
-      link: https://bioregistry.io/hao:0000494
+      curie: clao:0000968
+      identifier: 0000968
+      link: https://bioregistry.io/clao:0000968
       name: leg
-      prefix: hao
+      prefix: clao
   - source:
       curie: clao:0000968
       identifier: 0000968
@@ -6137,11 +6137,11 @@
       name: meconium
       prefix: bto
     target:
-      curie: hao:0002499
-      identifier: 0002499
-      link: https://bioregistry.io/hao:0002499
+      curie: uberon:0007109
+      identifier: 0007109
+      link: https://bioregistry.io/uberon:0007109
       name: meconium
-      prefix: hao
+      prefix: uberon
   - source:
       curie: bto:0000838
       identifier: 0000838
@@ -6149,11 +6149,11 @@
       name: meconium
       prefix: bto
     target:
-      curie: uberon:0007109
-      identifier: 0007109
-      link: https://bioregistry.io/uberon:0007109
+      curie: hao:0002499
+      identifier: 0002499
+      link: https://bioregistry.io/hao:0002499
       name: meconium
-      prefix: uberon
+      prefix: hao
   - source:
       curie: hao:0002499
       identifier: 0002499
@@ -6388,6 +6388,18 @@
       name: pharynx
       prefix: clao
     target:
+      curie: hao:0001740
+      identifier: '0001740'
+      link: https://bioregistry.io/hao:0001740
+      name: pharynx
+      prefix: hao
+  - source:
+      curie: clao:0001088
+      identifier: 0001088
+      link: https://bioregistry.io/clao:0001088
+      name: pharynx
+      prefix: clao
+    target:
       curie: lepao:0000059
       identifier: 0000059
       link: https://bioregistry.io/lepao:0000059
@@ -6405,18 +6417,6 @@
       link: https://bioregistry.io/uberon:0006562
       name: pharynx
       prefix: uberon
-  - source:
-      curie: clao:0001088
-      identifier: 0001088
-      link: https://bioregistry.io/clao:0001088
-      name: pharynx
-      prefix: clao
-    target:
-      curie: hao:0001740
-      identifier: '0001740'
-      link: https://bioregistry.io/hao:0001740
-      name: pharynx
-      prefix: hao
   - source:
       curie: hao:0001740
       identifier: '0001740'
@@ -6637,9 +6637,9 @@
       name: thorax
       prefix: bto
     target:
-      curie: hao:0001015
-      identifier: '0001015'
-      link: https://bioregistry.io/hao:0001015
+      curie: hao:0001970
+      identifier: 0001970
+      link: https://bioregistry.io/hao:0001970
       name: thorax
       prefix: hao
   - source:
@@ -6661,9 +6661,9 @@
       name: thorax
       prefix: bto
     target:
-      curie: hao:0001970
-      identifier: 0001970
-      link: https://bioregistry.io/hao:0001970
+      curie: hao:0001015
+      identifier: '0001015'
+      link: https://bioregistry.io/hao:0001015
       name: thorax
       prefix: hao
   - source:
@@ -6939,11 +6939,11 @@
       name: pronephros
       prefix: bto
     target:
-      curie: uberon:0002120
-      identifier: '0002120'
-      link: https://bioregistry.io/uberon:0002120
-      name: pronephros
-      prefix: uberon
+      curie: ncit:C34280
+      identifier: C34280
+      link: https://bioregistry.io/ncit:C34280
+      name: Pronephros
+      prefix: ncit
   - source:
       curie: bto:0001541
       identifier: '0001541'
@@ -6951,11 +6951,11 @@
       name: pronephros
       prefix: bto
     target:
-      curie: ncit:C34280
-      identifier: C34280
-      link: https://bioregistry.io/ncit:C34280
-      name: Pronephros
-      prefix: ncit
+      curie: uberon:0002120
+      identifier: '0002120'
+      link: https://bioregistry.io/uberon:0002120
+      name: pronephros
+      prefix: uberon
   - source:
       curie: ncit:C34280
       identifier: C34280
@@ -8720,11 +8720,11 @@
       name: KMS-12-BM cell
       prefix: bto
     target:
-      curie: cellosaurus:1334
-      identifier: '1334'
-      link: https://bioregistry.io/cellosaurus:1334
+      curie: efo:0006612
+      identifier: '0006612'
+      link: https://bioregistry.io/efo:0006612
       name: KMS-12-BM
-      prefix: cellosaurus
+      prefix: efo
   - source:
       curie: bto:0006459
       identifier: 0006459
@@ -8732,11 +8732,11 @@
       name: KMS-12-BM cell
       prefix: bto
     target:
-      curie: efo:0006612
-      identifier: '0006612'
-      link: https://bioregistry.io/efo:0006612
+      curie: cellosaurus:1334
+      identifier: '1334'
+      link: https://bioregistry.io/cellosaurus:1334
       name: KMS-12-BM
-      prefix: efo
+      prefix: cellosaurus
   - source:
       curie: cellosaurus:1334
       identifier: '1334'
@@ -9699,11 +9699,11 @@
       name: antiviral
       prefix: ido
     target:
-      curie: ncit:C281
-      identifier: C281
-      link: https://bioregistry.io/ncit:C281
-      name: Antiviral Agent
-      prefix: ncit
+      curie: mesh:D000998
+      identifier: D000998
+      link: https://bioregistry.io/mesh:D000998
+      name: Antiviral Agents
+      prefix: mesh
   - source:
       curie: ido:0000559
       identifier: 0000559
@@ -9711,11 +9711,11 @@
       name: antiviral
       prefix: ido
     target:
-      curie: mesh:D000998
-      identifier: D000998
-      link: https://bioregistry.io/mesh:D000998
-      name: Antiviral Agents
-      prefix: mesh
+      curie: ncit:C281
+      identifier: C281
+      link: https://bioregistry.io/ncit:C281
+      name: Antiviral Agent
+      prefix: ncit
   nodes:
     chebi:22587:
       identifier: '22587'
@@ -10789,11 +10789,11 @@
       name: fluorescence recovery after photobleaching
       prefix: chmo
     target:
-      curie: fix:0000867
-      identifier: 0000867
-      link: https://bioregistry.io/fix:0000867
+      curie: mi:1016
+      identifier: '1016'
+      link: https://bioregistry.io/mi:1016
       name: fluorescence recovery after photobleaching
-      prefix: fix
+      prefix: mi
   - source:
       curie: chmo:0000065
       identifier: '0000065'
@@ -10801,11 +10801,11 @@
       name: fluorescence recovery after photobleaching
       prefix: chmo
     target:
-      curie: mi:1016
-      identifier: '1016'
-      link: https://bioregistry.io/mi:1016
+      curie: fix:0000867
+      identifier: 0000867
+      link: https://bioregistry.io/fix:0000867
       name: fluorescence recovery after photobleaching
-      prefix: mi
+      prefix: fix
   - source:
       curie: fix:0000867
       identifier: 0000867
@@ -11294,18 +11294,6 @@
       name: mass spectrometry
       prefix: chmo
     target:
-      curie: ncit:C17156
-      identifier: C17156
-      link: https://bioregistry.io/ncit:C17156
-      name: Mass Spectrometry
-      prefix: ncit
-  - source:
-      curie: chmo:0000470
-      identifier: '0000470'
-      link: https://bioregistry.io/chmo:0000470
-      name: mass spectrometry
-      prefix: chmo
-    target:
       curie: fix:0000047
       identifier: '0000047'
       link: https://bioregistry.io/fix:0000047
@@ -11336,11 +11324,11 @@
       name: mass spectrometry
       prefix: ms
   - source:
-      curie: fbcv:0003218
-      identifier: 0003218
-      link: https://bioregistry.io/fbcv:0003218
+      curie: chmo:0000470
+      identifier: '0000470'
+      link: https://bioregistry.io/chmo:0000470
       name: mass spectrometry
-      prefix: fbcv
+      prefix: chmo
     target:
       curie: ncit:C17156
       identifier: C17156
@@ -11366,18 +11354,6 @@
       name: mass spectrometry
       prefix: fbcv
     target:
-      curie: goldbook:M03746
-      identifier: M03746
-      link: https://bioregistry.io/goldbook:M03746
-      name: mass spectrometry
-      prefix: goldbook
-  - source:
-      curie: fbcv:0003218
-      identifier: 0003218
-      link: https://bioregistry.io/fbcv:0003218
-      name: mass spectrometry
-      prefix: fbcv
-    target:
       curie: mmo:0000534
       identifier: '0000534'
       link: https://bioregistry.io/mmo:0000534
@@ -11396,11 +11372,11 @@
       name: mass spectrometry
       prefix: ms
   - source:
-      curie: fix:0000047
-      identifier: '0000047'
-      link: https://bioregistry.io/fix:0000047
+      curie: fbcv:0003218
+      identifier: 0003218
+      link: https://bioregistry.io/fbcv:0003218
       name: mass spectrometry
-      prefix: fix
+      prefix: fbcv
     target:
       curie: goldbook:M03746
       identifier: M03746
@@ -11408,35 +11384,11 @@
       name: mass spectrometry
       prefix: goldbook
   - source:
-      curie: fix:0000047
-      identifier: '0000047'
-      link: https://bioregistry.io/fix:0000047
+      curie: fbcv:0003218
+      identifier: 0003218
+      link: https://bioregistry.io/fbcv:0003218
       name: mass spectrometry
-      prefix: fix
-    target:
-      curie: mmo:0000534
-      identifier: '0000534'
-      link: https://bioregistry.io/mmo:0000534
-      name: mass spectrometry
-      prefix: mmo
-  - source:
-      curie: fix:0000047
-      identifier: '0000047'
-      link: https://bioregistry.io/fix:0000047
-      name: mass spectrometry
-      prefix: fix
-    target:
-      curie: ms:1000268
-      identifier: '1000268'
-      link: https://bioregistry.io/ms:1000268
-      name: mass spectrometry
-      prefix: ms
-  - source:
-      curie: fix:0000047
-      identifier: '0000047'
-      link: https://bioregistry.io/fix:0000047
-      name: mass spectrometry
-      prefix: fix
+      prefix: fbcv
     target:
       curie: ncit:C17156
       identifier: C17156
@@ -11444,11 +11396,11 @@
       name: Mass Spectrometry
       prefix: ncit
   - source:
-      curie: goldbook:M03746
-      identifier: M03746
-      link: https://bioregistry.io/goldbook:M03746
+      curie: fix:0000047
+      identifier: '0000047'
+      link: https://bioregistry.io/fix:0000047
       name: mass spectrometry
-      prefix: goldbook
+      prefix: fix
     target:
       curie: mmo:0000534
       identifier: '0000534'
@@ -11456,11 +11408,35 @@
       name: mass spectrometry
       prefix: mmo
   - source:
+      curie: fix:0000047
+      identifier: '0000047'
+      link: https://bioregistry.io/fix:0000047
+      name: mass spectrometry
+      prefix: fix
+    target:
       curie: goldbook:M03746
       identifier: M03746
       link: https://bioregistry.io/goldbook:M03746
       name: mass spectrometry
       prefix: goldbook
+  - source:
+      curie: fix:0000047
+      identifier: '0000047'
+      link: https://bioregistry.io/fix:0000047
+      name: mass spectrometry
+      prefix: fix
+    target:
+      curie: ms:1000268
+      identifier: '1000268'
+      link: https://bioregistry.io/ms:1000268
+      name: mass spectrometry
+      prefix: ms
+  - source:
+      curie: fix:0000047
+      identifier: '0000047'
+      link: https://bioregistry.io/fix:0000047
+      name: mass spectrometry
+      prefix: fix
     target:
       curie: ncit:C17156
       identifier: C17156
@@ -11486,17 +11462,29 @@
       name: mass spectrometry
       prefix: goldbook
     target:
+      curie: mmo:0000534
+      identifier: '0000534'
+      link: https://bioregistry.io/mmo:0000534
+      name: mass spectrometry
+      prefix: mmo
+  - source:
+      curie: goldbook:M03746
+      identifier: M03746
+      link: https://bioregistry.io/goldbook:M03746
+      name: mass spectrometry
+      prefix: goldbook
+    target:
       curie: ms:1000268
       identifier: '1000268'
       link: https://bioregistry.io/ms:1000268
       name: mass spectrometry
       prefix: ms
   - source:
-      curie: mmo:0000534
-      identifier: '0000534'
-      link: https://bioregistry.io/mmo:0000534
+      curie: goldbook:M03746
+      identifier: M03746
+      link: https://bioregistry.io/goldbook:M03746
       name: mass spectrometry
-      prefix: mmo
+      prefix: goldbook
     target:
       curie: ncit:C17156
       identifier: C17156
@@ -11515,6 +11503,18 @@
       link: https://bioregistry.io/ms:1000268
       name: mass spectrometry
       prefix: ms
+  - source:
+      curie: mmo:0000534
+      identifier: '0000534'
+      link: https://bioregistry.io/mmo:0000534
+      name: mass spectrometry
+      prefix: mmo
+    target:
+      curie: ncit:C17156
+      identifier: C17156
+      link: https://bioregistry.io/ncit:C17156
+      name: Mass Spectrometry
+      prefix: ncit
   - source:
       curie: ms:1000268
       identifier: '1000268'
@@ -11624,11 +11624,11 @@
       name: gas chromatography-mass spectrometry
       prefix: fix
     target:
-      curie: goldbook:12421
-      identifier: '12421'
-      link: https://bioregistry.io/goldbook:12421
+      curie: mmo:0000536
+      identifier: '0000536'
+      link: https://bioregistry.io/mmo:0000536
       name: gas chromatography-mass spectrometry
-      prefix: goldbook
+      prefix: mmo
   - source:
       curie: fix:0000921
       identifier: 0000921
@@ -11636,11 +11636,11 @@
       name: gas chromatography-mass spectrometry
       prefix: fix
     target:
-      curie: mmo:0000536
-      identifier: '0000536'
-      link: https://bioregistry.io/mmo:0000536
+      curie: goldbook:12421
+      identifier: '12421'
+      link: https://bioregistry.io/goldbook:12421
       name: gas chromatography-mass spectrometry
-      prefix: mmo
+      prefix: goldbook
   - source:
       curie: fix:0000921
       identifier: 0000921
@@ -11822,11 +11822,11 @@
       name: liquid chromatography-mass spectrometry
       prefix: chmo
     target:
-      curie: fix:0000924
-      identifier: 0000924
-      link: https://bioregistry.io/fix:0000924
+      curie: mmo:0000535
+      identifier: '0000535'
+      link: https://bioregistry.io/mmo:0000535
       name: liquid chromatography-mass spectrometry
-      prefix: fix
+      prefix: mmo
   - source:
       curie: chmo:0000524
       identifier: '0000524'
@@ -11834,11 +11834,11 @@
       name: liquid chromatography-mass spectrometry
       prefix: chmo
     target:
-      curie: mmo:0000535
-      identifier: '0000535'
-      link: https://bioregistry.io/mmo:0000535
+      curie: fix:0000924
+      identifier: 0000924
+      link: https://bioregistry.io/fix:0000924
       name: liquid chromatography-mass spectrometry
-      prefix: mmo
+      prefix: fix
   - source:
       curie: chmo:0000524
       identifier: '0000524'
@@ -11858,11 +11858,11 @@
       name: liquid chromatography-mass spectrometry
       prefix: fix
     target:
-      curie: mmo:0000535
-      identifier: '0000535'
-      link: https://bioregistry.io/mmo:0000535
+      curie: goldbook:12466
+      identifier: '12466'
+      link: https://bioregistry.io/goldbook:12466
       name: liquid chromatography-mass spectrometry
-      prefix: mmo
+      prefix: goldbook
   - source:
       curie: fix:0000924
       identifier: 0000924
@@ -11870,11 +11870,11 @@
       name: liquid chromatography-mass spectrometry
       prefix: fix
     target:
-      curie: goldbook:12466
-      identifier: '12466'
-      link: https://bioregistry.io/goldbook:12466
+      curie: mmo:0000535
+      identifier: '0000535'
+      link: https://bioregistry.io/mmo:0000535
       name: liquid chromatography-mass spectrometry
-      prefix: goldbook
+      prefix: mmo
   - source:
       curie: fix:0000924
       identifier: 0000924
@@ -11887,18 +11887,6 @@
       link: https://bioregistry.io/obi:0003097
       name: liquid chromatography mass spectrometry assay
       prefix: obi
-  - source:
-      curie: goldbook:12466
-      identifier: '12466'
-      link: https://bioregistry.io/goldbook:12466
-      name: liquid chromatography-mass spectrometry
-      prefix: goldbook
-    target:
-      curie: mmo:0000535
-      identifier: '0000535'
-      link: https://bioregistry.io/mmo:0000535
-      name: liquid chromatography-mass spectrometry
-      prefix: mmo
   - source:
       curie: goldbook:12466
       identifier: '12466'
@@ -11911,6 +11899,18 @@
       link: https://bioregistry.io/mesh:D000097922
       name: Liquid Chromatography-Mass Spectrometry
       prefix: mesh
+  - source:
+      curie: goldbook:12466
+      identifier: '12466'
+      link: https://bioregistry.io/goldbook:12466
+      name: liquid chromatography-mass spectrometry
+      prefix: goldbook
+    target:
+      curie: mmo:0000535
+      identifier: '0000535'
+      link: https://bioregistry.io/mmo:0000535
+      name: liquid chromatography-mass spectrometry
+      prefix: mmo
   - source:
       curie: goldbook:12466
       identifier: '12466'
@@ -11974,18 +11974,6 @@
       name: secondary ion mass spectrometry
       prefix: chmo
     target:
-      curie: ncit:C154790
-      identifier: C154790
-      link: https://bioregistry.io/ncit:C154790
-      name: Secondary Ion Mass Spectrometry
-      prefix: ncit
-  - source:
-      curie: chmo:0000560
-      identifier: '0000560'
-      link: https://bioregistry.io/chmo:0000560
-      name: secondary ion mass spectrometry
-      prefix: chmo
-    target:
       curie: fix:0000122
       identifier: '0000122'
       link: https://bioregistry.io/fix:0000122
@@ -12004,6 +11992,18 @@
       name: SIMS microscopy
       prefix: fix
   - source:
+      curie: chmo:0000560
+      identifier: '0000560'
+      link: https://bioregistry.io/chmo:0000560
+      name: secondary ion mass spectrometry
+      prefix: chmo
+    target:
+      curie: ncit:C154790
+      identifier: C154790
+      link: https://bioregistry.io/ncit:C154790
+      name: Secondary Ion Mass Spectrometry
+      prefix: ncit
+  - source:
       curie: fix:0000122
       identifier: '0000122'
       link: https://bioregistry.io/fix:0000122
@@ -12046,11 +12046,11 @@
       name: SIMS microscopy
       prefix: fix
     target:
-      curie: goldbook:09192
-      identifier: 09192
-      link: https://bioregistry.io/goldbook:09192
-      name: secondary-ion mass spectrometry
-      prefix: goldbook
+      curie: ncit:C154790
+      identifier: C154790
+      link: https://bioregistry.io/ncit:C154790
+      name: Secondary Ion Mass Spectrometry
+      prefix: ncit
   - source:
       curie: fix:0000960
       identifier: 0000960
@@ -12058,23 +12058,11 @@
       name: SIMS microscopy
       prefix: fix
     target:
-      curie: ncit:C154790
-      identifier: C154790
-      link: https://bioregistry.io/ncit:C154790
-      name: Secondary Ion Mass Spectrometry
-      prefix: ncit
-  - source:
       curie: goldbook:09192
       identifier: 09192
       link: https://bioregistry.io/goldbook:09192
       name: secondary-ion mass spectrometry
       prefix: goldbook
-    target:
-      curie: ncit:C154790
-      identifier: C154790
-      link: https://bioregistry.io/ncit:C154790
-      name: Secondary Ion Mass Spectrometry
-      prefix: ncit
   - source:
       curie: goldbook:09192
       identifier: 09192
@@ -12087,6 +12075,18 @@
       link: https://bioregistry.io/mesh:D018629
       name: Spectrometry, Mass, Secondary Ion
       prefix: mesh
+  - source:
+      curie: goldbook:09192
+      identifier: 09192
+      link: https://bioregistry.io/goldbook:09192
+      name: secondary-ion mass spectrometry
+      prefix: goldbook
+    target:
+      curie: ncit:C154790
+      identifier: C154790
+      link: https://bioregistry.io/ncit:C154790
+      name: Secondary Ion Mass Spectrometry
+      prefix: ncit
   nodes:
     chmo:0000560:
       identifier: '0000560'
@@ -12184,18 +12184,6 @@
       name: tandem mass spectrometry
       prefix: chmo
     target:
-      curie: efo:0030056
-      identifier: '0030056'
-      link: https://bioregistry.io/efo:0030056
-      name: tandem mass spectrometry
-      prefix: efo
-  - source:
-      curie: chmo:0000575
-      identifier: '0000575'
-      link: https://bioregistry.io/chmo:0000575
-      name: tandem mass spectrometry
-      prefix: chmo
-    target:
       curie: fix:0000084
       identifier: 0000084
       link: https://bioregistry.io/fix:0000084
@@ -12213,6 +12201,18 @@
       link: https://bioregistry.io/ncit:C18142
       name: Tandem Mass Spectrometry
       prefix: ncit
+  - source:
+      curie: chmo:0000575
+      identifier: '0000575'
+      link: https://bioregistry.io/chmo:0000575
+      name: tandem mass spectrometry
+      prefix: chmo
+    target:
+      curie: efo:0030056
+      identifier: '0030056'
+      link: https://bioregistry.io/efo:0030056
+      name: tandem mass spectrometry
+      prefix: efo
   - source:
       curie: efo:0030056
       identifier: '0030056'
@@ -12283,6 +12283,18 @@
       name: nuclear magnetic resonance spectroscopy
       prefix: chmo
     target:
+      curie: fix:0000012
+      identifier: '0000012'
+      link: https://bioregistry.io/fix:0000012
+      name: magnetic resonance spectroscopy
+      prefix: fix
+  - source:
+      curie: chmo:0000591
+      identifier: 0000591
+      link: https://bioregistry.io/chmo:0000591
+      name: nuclear magnetic resonance spectroscopy
+      prefix: chmo
+    target:
       curie: maxo:0020033
       identifier: '0020033'
       link: https://bioregistry.io/maxo:0020033
@@ -12301,18 +12313,6 @@
       name: nuclear magnetic resonance spectroscopy
       prefix: mmo
   - source:
-      curie: chmo:0000591
-      identifier: 0000591
-      link: https://bioregistry.io/chmo:0000591
-      name: nuclear magnetic resonance spectroscopy
-      prefix: chmo
-    target:
-      curie: fix:0000012
-      identifier: '0000012'
-      link: https://bioregistry.io/fix:0000012
-      name: magnetic resonance spectroscopy
-      prefix: fix
-  - source:
       curie: fix:0000012
       identifier: '0000012'
       link: https://bioregistry.io/fix:0000012
@@ -12355,11 +12355,11 @@
       name: nuclear magnetic resonance spectroscopy
       prefix: goldbook
     target:
-      curie: mmo:0000709
-      identifier: 0000709
-      link: https://bioregistry.io/mmo:0000709
-      name: nuclear magnetic resonance spectroscopy
-      prefix: mmo
+      curie: maxo:0020033
+      identifier: '0020033'
+      link: https://bioregistry.io/maxo:0020033
+      name: magnetic resonance spectroscopy
+      prefix: maxo
   - source:
       curie: goldbook:08218
       identifier: 08218
@@ -12367,11 +12367,11 @@
       name: nuclear magnetic resonance spectroscopy
       prefix: goldbook
     target:
-      curie: maxo:0020033
-      identifier: '0020033'
-      link: https://bioregistry.io/maxo:0020033
-      name: magnetic resonance spectroscopy
-      prefix: maxo
+      curie: mmo:0000709
+      identifier: 0000709
+      link: https://bioregistry.io/mmo:0000709
+      name: nuclear magnetic resonance spectroscopy
+      prefix: mmo
   - source:
       curie: goldbook:08218
       identifier: 08218
@@ -13433,11 +13433,11 @@
       name: chitin
       prefix: chebi
     target:
-      curie: clao:0001184
-      identifier: 0001184
-      link: https://bioregistry.io/clao:0001184
+      curie: lepao:0000016
+      identifier: '0000016'
+      link: https://bioregistry.io/lepao:0000016
       name: chitin
-      prefix: clao
+      prefix: lepao
   - source:
       curie: chebi:17029
       identifier: '17029'
@@ -13445,11 +13445,11 @@
       name: chitin
       prefix: chebi
     target:
-      curie: lepao:0000016
-      identifier: '0000016'
-      link: https://bioregistry.io/lepao:0000016
+      curie: clao:0001184
+      identifier: 0001184
+      link: https://bioregistry.io/clao:0001184
       name: chitin
-      prefix: lepao
+      prefix: clao
   - source:
       curie: clao:0001184
       identifier: 0001184
@@ -13646,11 +13646,11 @@
       name: anthrax
       prefix: cpt
     target:
-      curie: vo:0000013
-      identifier: '0000013'
-      link: https://bioregistry.io/vo:0000013
-      name: Bacillus anthracis vaccine
-      prefix: vo
+      curie: cvx:24
+      identifier: '24'
+      link: https://bioregistry.io/cvx:24
+      name: anthrax vaccine
+      prefix: cvx
   - source:
       curie: cpt:90581
       identifier: '90581'
@@ -13658,11 +13658,11 @@
       name: anthrax
       prefix: cpt
     target:
-      curie: cvx:24
-      identifier: '24'
-      link: https://bioregistry.io/cvx:24
-      name: anthrax vaccine
-      prefix: cvx
+      curie: vo:0000013
+      identifier: '0000013'
+      link: https://bioregistry.io/vo:0000013
+      name: Bacillus anthracis vaccine
+      prefix: vo
   - source:
       curie: cvx:24
       identifier: '24'
@@ -13704,30 +13704,6 @@
       name: BCG
       prefix: cpt
     target:
-      curie: cvx:19
-      identifier: '19'
-      link: https://bioregistry.io/cvx:19
-      name: Bacillus Calmette-Guerin vaccine
-      prefix: cvx
-  - source:
-      curie: cpt:90585
-      identifier: '90585'
-      link: https://bioregistry.io/cpt:90585
-      name: BCG
-      prefix: cpt
-    target:
-      curie: dron:00012890
-      identifier: 00012890
-      link: https://bioregistry.io/dron:00012890
-      name: BCG Vaccine
-      prefix: dron
-  - source:
-      curie: cpt:90585
-      identifier: '90585'
-      link: https://bioregistry.io/cpt:90585
-      name: BCG
-      prefix: cpt
-    target:
       curie: cpt:90728
       identifier: '90728'
       link: https://bioregistry.io/cpt:90728
@@ -13740,11 +13716,35 @@
       name: BCG
       prefix: cpt
     target:
+      curie: cvx:19
+      identifier: '19'
+      link: https://bioregistry.io/cvx:19
+      name: Bacillus Calmette-Guerin vaccine
+      prefix: cvx
+  - source:
+      curie: cpt:90585
+      identifier: '90585'
+      link: https://bioregistry.io/cpt:90585
+      name: BCG
+      prefix: cpt
+    target:
       curie: drugbank:DB12768
       identifier: DB12768
       link: https://bioregistry.io/drugbank:DB12768
       name: BCG vaccine
       prefix: drugbank
+  - source:
+      curie: cpt:90585
+      identifier: '90585'
+      link: https://bioregistry.io/cpt:90585
+      name: BCG
+      prefix: cpt
+    target:
+      curie: dron:00012890
+      identifier: 00012890
+      link: https://bioregistry.io/dron:00012890
+      name: BCG Vaccine
+      prefix: dron
   - source:
       curie: cpt:90585
       identifier: '90585'
@@ -14165,11 +14165,11 @@
       name: measles
       prefix: cpt
     target:
-      curie: vo:0000654
-      identifier: '0000654'
-      link: https://bioregistry.io/vo:0000654
-      name: Measles virus vaccine
-      prefix: vo
+      curie: cvx:05
+      identifier: '05'
+      link: https://bioregistry.io/cvx:05
+      name: measles virus vaccine
+      prefix: cvx
   - source:
       curie: cpt:90705
       identifier: '90705'
@@ -14177,11 +14177,11 @@
       name: measles
       prefix: cpt
     target:
-      curie: cvx:05
-      identifier: '05'
-      link: https://bioregistry.io/cvx:05
-      name: measles virus vaccine
-      prefix: cvx
+      curie: vo:0000654
+      identifier: '0000654'
+      link: https://bioregistry.io/vo:0000654
+      name: Measles virus vaccine
+      prefix: vo
   - source:
       curie: cvx:05
       identifier: '05'
@@ -15581,17 +15581,29 @@
       name: alopecia universalis
       prefix: doid
     target:
-      curie: hp:0002289
-      identifier: 0002289
-      link: https://bioregistry.io/hp:0002289
-      name: Alopecia universalis
-      prefix: hp
+      curie: mondo:0800198
+      identifier: 0800198
+      link: https://bioregistry.io/mondo:0800198
+      name: alopecia universalis
+      prefix: mondo
   - source:
       curie: doid:0050634
       identifier: '0050634'
       link: https://bioregistry.io/doid:0050634
       name: alopecia universalis
       prefix: doid
+    target:
+      curie: hp:0002289
+      identifier: 0002289
+      link: https://bioregistry.io/hp:0002289
+      name: Alopecia universalis
+      prefix: hp
+  - source:
+      curie: hp:0002289
+      identifier: 0002289
+      link: https://bioregistry.io/hp:0002289
+      name: Alopecia universalis
+      prefix: hp
     target:
       curie: mondo:0800198
       identifier: 0800198
@@ -15610,18 +15622,6 @@
       link: https://bioregistry.io/umls:C0263505
       name: Alopecia universalis
       prefix: umls
-  - source:
-      curie: hp:0002289
-      identifier: 0002289
-      link: https://bioregistry.io/hp:0002289
-      name: Alopecia universalis
-      prefix: hp
-    target:
-      curie: mondo:0800198
-      identifier: 0800198
-      link: https://bioregistry.io/mondo:0800198
-      name: alopecia universalis
-      prefix: mondo
   - source:
       curie: mesh:C537055
       identifier: C537055
@@ -16313,11 +16313,11 @@
       name: cardiac arrest
       prefix: efo
     target:
-      curie: hp:0001695
-      identifier: 0001695
-      link: https://bioregistry.io/hp:0001695
-      name: Cardiac arrest
-      prefix: hp
+      curie: oae:0000461
+      identifier: '0000461'
+      link: https://bioregistry.io/oae:0000461
+      name: cardiac arrest
+      prefix: oae
   - source:
       curie: efo:0009492
       identifier: 0009492
@@ -16325,11 +16325,11 @@
       name: cardiac arrest
       prefix: efo
     target:
-      curie: oae:0000461
-      identifier: '0000461'
-      link: https://bioregistry.io/oae:0000461
-      name: cardiac arrest
-      prefix: oae
+      curie: hp:0001695
+      identifier: 0001695
+      link: https://bioregistry.io/hp:0001695
+      name: Cardiac arrest
+      prefix: hp
   nodes:
     doid:0060319:
       identifier: 0060319
@@ -17577,11 +17577,11 @@
       name: osteomalacia
       prefix: efo
     target:
-      curie: hp:0002749
-      identifier: 0002749
-      link: https://bioregistry.io/hp:0002749
+      curie: mesh:D010018
+      identifier: D010018
+      link: https://bioregistry.io/mesh:D010018
       name: Osteomalacia
-      prefix: hp
+      prefix: mesh
   - source:
       curie: efo:1002027
       identifier: '1002027'
@@ -17589,11 +17589,11 @@
       name: osteomalacia
       prefix: efo
     target:
-      curie: mesh:D010018
-      identifier: D010018
-      link: https://bioregistry.io/mesh:D010018
+      curie: hp:0002749
+      identifier: 0002749
+      link: https://bioregistry.io/hp:0002749
       name: Osteomalacia
-      prefix: mesh
+      prefix: hp
   nodes:
     doid:10573:
       identifier: '10573'
@@ -18435,11 +18435,11 @@
       name: Smallpox Vaccine
       prefix: dron
     target:
-      curie: vo:0000651
-      identifier: '0000651'
-      link: https://bioregistry.io/vo:0000651
-      name: Smallpox virus vaccine
-      prefix: vo
+      curie: mesh:D012900
+      identifier: D012900
+      link: https://bioregistry.io/mesh:D012900
+      name: Smallpox Vaccine
+      prefix: mesh
   - source:
       curie: dron:00017235
       identifier: '00017235'
@@ -18447,11 +18447,11 @@
       name: Smallpox Vaccine
       prefix: dron
     target:
-      curie: mesh:D012900
-      identifier: D012900
-      link: https://bioregistry.io/mesh:D012900
-      name: Smallpox Vaccine
-      prefix: mesh
+      curie: vo:0000651
+      identifier: '0000651'
+      link: https://bioregistry.io/vo:0000651
+      name: Smallpox virus vaccine
+      prefix: vo
   - source:
       curie: vo:0000651
       identifier: '0000651'
@@ -20342,11 +20342,11 @@
       name: Population Group
       prefix: ncit
     target:
-      curie: pco:0000001
-      identifier: '0000001'
-      link: https://bioregistry.io/pco:0000001
+      curie: obi:0000181
+      identifier: 0000181
+      link: https://bioregistry.io/obi:0000181
       name: population
-      prefix: pco
+      prefix: obi
   - source:
       curie: ncit:C17005
       identifier: C17005
@@ -20354,11 +20354,11 @@
       name: Population Group
       prefix: ncit
     target:
-      curie: obi:0000181
-      identifier: 0000181
-      link: https://bioregistry.io/obi:0000181
+      curie: pco:0000001
+      identifier: '0000001'
+      link: https://bioregistry.io/pco:0000001
       name: population
-      prefix: obi
+      prefix: pco
   - source:
       curie: obi:0000181
       identifier: 0000181
@@ -20990,10 +20990,10 @@
       name: tumor necrosis factor-mediated signaling pathway
       prefix: go
     target:
-      curie: go:0033210
-      identifier: '0033210'
-      link: https://bioregistry.io/go:0033210
-      name: leptin-mediated signaling pathway
+      curie: go:0033211
+      identifier: '0033211'
+      link: https://bioregistry.io/go:0033211
+      name: adiponectin-activated signaling pathway
       prefix: go
   - source:
       curie: go:0033209
@@ -21002,10 +21002,10 @@
       name: tumor necrosis factor-mediated signaling pathway
       prefix: go
     target:
-      curie: go:0033211
-      identifier: '0033211'
-      link: https://bioregistry.io/go:0033211
-      name: adiponectin-activated signaling pathway
+      curie: go:0033210
+      identifier: '0033210'
+      link: https://bioregistry.io/go:0033210
+      name: leptin-mediated signaling pathway
       prefix: go
   - source:
       curie: go:0033210
@@ -21106,11 +21106,11 @@
       name: Collagen
       prefix: chebi
     target:
-      curie: pfam:PF01391
-      identifier: PF01391
-      link: https://bioregistry.io/pfam:PF01391
-      name: Collagen
-      prefix: pfam
+      curie: lepao:0000067
+      identifier: '0000067'
+      link: https://bioregistry.io/lepao:0000067
+      name: collagen
+      prefix: lepao
   - source:
       curie: chebi:3815
       identifier: '3815'
@@ -21118,11 +21118,11 @@
       name: Collagen
       prefix: chebi
     target:
-      curie: lepao:0000067
-      identifier: '0000067'
-      link: https://bioregistry.io/lepao:0000067
-      name: collagen
-      prefix: lepao
+      curie: pfam:PF01391
+      identifier: PF01391
+      link: https://bioregistry.io/pfam:PF01391
+      name: Collagen
+      prefix: pfam
   - source:
       curie: lepao:0000067
       identifier: '0000067'
@@ -21384,11 +21384,11 @@
       name: reticulocyte count
       prefix: efo
     target:
-      curie: ncit:C51947
-      identifier: C51947
-      link: https://bioregistry.io/ncit:C51947
-      name: Reticulocyte Count
-      prefix: ncit
+      curie: maxo:0000825
+      identifier: 0000825
+      link: https://bioregistry.io/maxo:0000825
+      name: reticulocyte count
+      prefix: maxo
   - source:
       curie: efo:0007986
       identifier: 0007986
@@ -21396,11 +21396,11 @@
       name: reticulocyte count
       prefix: efo
     target:
-      curie: maxo:0000825
-      identifier: 0000825
-      link: https://bioregistry.io/maxo:0000825
-      name: reticulocyte count
-      prefix: maxo
+      curie: ncit:C51947
+      identifier: C51947
+      link: https://bioregistry.io/ncit:C51947
+      name: Reticulocyte Count
+      prefix: ncit
   - source:
       curie: maxo:0000825
       identifier: 0000825
@@ -22788,11 +22788,11 @@
       name: Pallidopontonigral Degeneration
       prefix: mesh
     target:
-      curie: ncit:C84719
-      identifier: C84719
-      link: https://bioregistry.io/ncit:C84719
+      curie: mesh:D057180
+      identifier: D057180
+      link: https://bioregistry.io/mesh:D057180
       name: Frontotemporal Dementia
-      prefix: ncit
+      prefix: mesh
   - source:
       curie: mesh:C563003
       identifier: C563003
@@ -22800,11 +22800,11 @@
       name: Pallidopontonigral Degeneration
       prefix: mesh
     target:
-      curie: mesh:D057180
-      identifier: D057180
-      link: https://bioregistry.io/mesh:D057180
+      curie: ncit:C84719
+      identifier: C84719
+      link: https://bioregistry.io/ncit:C84719
       name: Frontotemporal Dementia
-      prefix: mesh
+      prefix: ncit
   nodes:
     doid:9255:
       identifier: '9255'
@@ -23559,10 +23559,10 @@
       name: limonene
       prefix: chebi
     target:
-      curie: sibo:0000223
-      identifier: '0000223'
-      link: https://bioregistry.io/sibo:0000223
-      name: Limonene
+      curie: sibo:0000359
+      identifier: 0000359
+      link: https://bioregistry.io/sibo:0000359
+      name: limonene
       prefix: sibo
   - source:
       curie: chebi:15384
@@ -23571,10 +23571,10 @@
       name: limonene
       prefix: chebi
     target:
-      curie: sibo:0000359
-      identifier: 0000359
-      link: https://bioregistry.io/sibo:0000359
-      name: limonene
+      curie: sibo:0000223
+      identifier: '0000223'
+      link: https://bioregistry.io/sibo:0000223
+      name: Limonene
       prefix: sibo
   - source:
       curie: sibo:0000223
@@ -24777,9 +24777,9 @@
       name: Carboxylic Acids
       prefix: ncit
     target:
-      curie: sibo:0000033
-      identifier: '0000033'
-      link: https://bioregistry.io/sibo:0000033
+      curie: sibo:0000159
+      identifier: 0000159
+      link: https://bioregistry.io/sibo:0000159
       name: Carboxylic acids
       prefix: sibo
   - source:
@@ -24789,9 +24789,9 @@
       name: Carboxylic Acids
       prefix: ncit
     target:
-      curie: sibo:0000159
-      identifier: 0000159
-      link: https://bioregistry.io/sibo:0000159
+      curie: sibo:0000033
+      identifier: '0000033'
+      link: https://bioregistry.io/sibo:0000033
       name: Carboxylic acids
       prefix: sibo
   - source:
@@ -25531,11 +25531,11 @@
       name: glycine
       prefix: chebi
     target:
-      curie: sibo:0000200
-      identifier: '0000200'
-      link: https://bioregistry.io/sibo:0000200
-      name: Glycine
-      prefix: sibo
+      curie: so:0001443
+      identifier: '0001443'
+      link: https://bioregistry.io/so:0001443
+      name: glycine
+      prefix: so
   - source:
       curie: chebi:15428
       identifier: '15428'
@@ -25543,11 +25543,11 @@
       name: glycine
       prefix: chebi
     target:
-      curie: so:0001443
-      identifier: '0001443'
-      link: https://bioregistry.io/so:0001443
-      name: glycine
-      prefix: so
+      curie: sibo:0000200
+      identifier: '0000200'
+      link: https://bioregistry.io/sibo:0000200
+      name: Glycine
+      prefix: sibo
   - source:
       curie: sibo:0000200
       identifier: '0000200'
@@ -26343,11 +26343,11 @@
       name: phenotype
       prefix: efo
     target:
-      curie: phipo:0000505
-      identifier: '0000505'
-      link: https://bioregistry.io/phipo:0000505
+      curie: ogms:0000023
+      identifier: '0000023'
+      link: https://bioregistry.io/ogms:0000023
       name: phenotype
-      prefix: phipo
+      prefix: ogms
   - source:
       curie: efo:0000651
       identifier: '0000651'
@@ -26367,18 +26367,6 @@
       name: phenotype
       prefix: efo
     target:
-      curie: ogms:0000023
-      identifier: '0000023'
-      link: https://bioregistry.io/ogms:0000023
-      name: phenotype
-      prefix: ogms
-  - source:
-      curie: mi:2261
-      identifier: '2261'
-      link: https://bioregistry.io/mi:2261
-      name: phenotype
-      prefix: mi
-    target:
       curie: phipo:0000505
       identifier: '0000505'
       link: https://bioregistry.io/phipo:0000505
@@ -26396,6 +26384,18 @@
       link: https://bioregistry.io/ogms:0000023
       name: phenotype
       prefix: ogms
+  - source:
+      curie: mi:2261
+      identifier: '2261'
+      link: https://bioregistry.io/mi:2261
+      name: phenotype
+      prefix: mi
+    target:
+      curie: phipo:0000505
+      identifier: '0000505'
+      link: https://bioregistry.io/phipo:0000505
+      name: phenotype
+      prefix: phipo
   - source:
       curie: ogms:0000023
       identifier: '0000023'
@@ -27196,6 +27196,18 @@
       name: Binomial Distribution
       prefix: ncit
     target:
+      curie: obcs:0000044
+      identifier: '0000044'
+      link: https://bioregistry.io/obcs:0000044
+      name: binomial distribution
+      prefix: obcs
+  - source:
+      curie: ncit:C53208
+      identifier: C53208
+      link: https://bioregistry.io/ncit:C53208
+      name: Binomial Distribution
+      prefix: ncit
+    target:
       curie: stato:0000262
       identifier: '0000262'
       link: https://bioregistry.io/stato:0000262
@@ -27214,17 +27226,17 @@
       name: binomial distribution
       prefix: stato
   - source:
-      curie: ncit:C53208
-      identifier: C53208
-      link: https://bioregistry.io/ncit:C53208
-      name: Binomial Distribution
-      prefix: ncit
-    target:
       curie: obcs:0000044
       identifier: '0000044'
       link: https://bioregistry.io/obcs:0000044
       name: binomial distribution
       prefix: obcs
+    target:
+      curie: stato:0000276
+      identifier: '0000276'
+      link: https://bioregistry.io/stato:0000276
+      name: binomial distribution
+      prefix: stato
   - source:
       curie: obcs:0000044
       identifier: '0000044'
@@ -27236,18 +27248,6 @@
       identifier: '0000262'
       link: https://bioregistry.io/stato:0000262
       name: Bernoulli distribution
-      prefix: stato
-  - source:
-      curie: obcs:0000044
-      identifier: '0000044'
-      link: https://bioregistry.io/obcs:0000044
-      name: binomial distribution
-      prefix: obcs
-    target:
-      curie: stato:0000276
-      identifier: '0000276'
-      link: https://bioregistry.io/stato:0000276
-      name: binomial distribution
       prefix: stato
   - source:
       curie: stato:0000262
@@ -27382,11 +27382,11 @@
       name: bronchoconstriction
       prefix: efo
     target:
-      curie: ncit:C40942
-      identifier: C40942
-      link: https://bioregistry.io/ncit:C40942
+      curie: hp:4000007
+      identifier: '4000007'
+      link: https://bioregistry.io/hp:4000007
       name: Bronchoconstriction
-      prefix: ncit
+      prefix: hp
   - source:
       curie: efo:0009836
       identifier: 0009836
@@ -27394,11 +27394,11 @@
       name: bronchoconstriction
       prefix: efo
     target:
-      curie: hp:4000007
-      identifier: '4000007'
-      link: https://bioregistry.io/hp:4000007
+      curie: ncit:C40942
+      identifier: C40942
+      link: https://bioregistry.io/ncit:C40942
       name: Bronchoconstriction
-      prefix: hp
+      prefix: ncit
   - source:
       curie: hp:4000007
       identifier: '4000007'
@@ -30816,11 +30816,11 @@
       name: Phylum
       prefix: ncit
     target:
-      curie: umls:C1709533
-      identifier: C1709533
-      link: https://bioregistry.io/umls:C1709533
-      name: Phylum (taxon)
-      prefix: umls
+      curie: tdwg.taxonrank:Phylum
+      identifier: Phylum
+      link: https://bioregistry.io/tdwg.taxonrank:Phylum
+      name: Phylum
+      prefix: tdwg.taxonrank
   - source:
       curie: ncit:C45277
       identifier: C45277
@@ -30828,18 +30828,6 @@
       name: Phylum
       prefix: ncit
     target:
-      curie: tdwg.taxonrank:Phylum
-      identifier: Phylum
-      link: https://bioregistry.io/tdwg.taxonrank:Phylum
-      name: Phylum
-      prefix: tdwg.taxonrank
-  - source:
-      curie: snomedct:31891000009101
-      identifier: '31891000009101'
-      link: https://bioregistry.io/snomedct:31891000009101
-      name: Phylum
-      prefix: snomedct
-    target:
       curie: umls:C1709533
       identifier: C1709533
       link: https://bioregistry.io/umls:C1709533
@@ -30857,6 +30845,18 @@
       link: https://bioregistry.io/tdwg.taxonrank:Phylum
       name: Phylum
       prefix: tdwg.taxonrank
+  - source:
+      curie: snomedct:31891000009101
+      identifier: '31891000009101'
+      link: https://bioregistry.io/snomedct:31891000009101
+      name: Phylum
+      prefix: snomedct
+    target:
+      curie: umls:C1709533
+      identifier: C1709533
+      link: https://bioregistry.io/umls:C1709533
+      name: Phylum (taxon)
+      prefix: umls
   - source:
       curie: tdwg.taxonrank:Phylum
       identifier: Phylum
